@@ -27,6 +27,6 @@ Gumroad、Paddle、Lemon Squeezy 三家均帮助商家解决了跨境税务合�
 
 | 平台 | 手续费 | 支付方式 | 出金方式 | API | 备注 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| Gumroad | 10% | 银行卡、PayPal、苹果支付、谷歌支付 | 银行卡（香港）、PayPal、Stripe | 🌟 ||
+| Gumroad | 10% | 银行卡、PayPal、苹果支付、谷歌支付 | 银行卡、PayPal、Stripe | 🌟 | 大陆地区需要使用香港银行卡出金 |
 | Paddle | 5% + 50¢ | 银行卡、PayPal、苹果支付、谷歌支付、支付宝 | PayPal、Payoneer、Wire | 🌟🌟🌟 | 若产品售价低于 $10，需要联系客服 |
-| Lemon Squeezy | 5% + 50¢ | 银行卡、PayPal、苹果支付、谷歌支付、支付宝、微信支付 | 银行卡（香港）、PayPal | 🌟🌟 ||
+| Lemon Squeezy | 5% + 50¢ | 银行卡、PayPal、苹果支付、谷歌支付、支付宝、微信支付 | 银行卡、PayPal | 🌟🌟 | 大陆地区需要使用香港银行卡出金 |
