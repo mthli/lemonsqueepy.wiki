@@ -21,12 +21,12 @@
 
 尽管笔者给出了 Stripe、Gumroad、Paddle、Lemon Squeezy 四个选项，但其实只有两个选项：Stripe 和其他。
 
-不选择 Stripe 的原因简单而直接：因为笔者生活在中国大陆，获取一个合法有效的 Stripe 收款账户难度较高，有潜在的税务合规问题，因此优先考虑其他选项。其实可以使用 Stripe Atlas 注册一家海外公司，感兴趣的读者可以参阅这篇文章 [Stripe Atlas Review: How we started a US Company as non-US residents](https://rapidr.io/blog/stripe-atlas/)。
+不选择 Stripe 的原因简单而直接：因为笔者生活在中国大陆，获取一个合法有效的 Stripe 收款账户难度较高，有潜在的跨境税务合规问题，因此优先考虑其他选项。其实可以使用 Stripe Atlas 注册一家海外公司，感兴趣的读者可以参阅这篇文章 [Stripe Atlas Review: How we started a US Company as non-US residents](https://rapidr.io/blog/stripe-atlas/)。
 
-接下来对比 Gumroad、Paddle、Lemon Squeezy 三家：
+Gumroad、Paddle、Lemon Squeezy 三家均帮助商家解决了跨境税务合规核问题，不同点在于：
 
-| 平台 | 手续费 | 跨境销售税合规 | 可销售种类 | API 文档 |
+| 平台 | 手续费 | 支付方式 | 出金方式 | API 接入 |
 | :--- | :--- | :--- | :--- | :--- |
-| Gumroad | 10% | 支持 | 数字产品、实体产品和会员资格 | 🌟 |
-| Paddle | 5% + 50¢ | 支持 | XXX | 🌟🌟🌟 |
-| Lemon Squeezy | 5% + 50¢ | 支持 | 数字产品、会员资格 | 🌟🌟 |
+| Gumroad | 10% | XXX | XXX | 🌟 |
+| Paddle | 5% + 50¢ | XXX | XXX | 🌟🌟🌟 |
+| Lemon Squeezy | 5% + 50¢ | XXX | XXX | 🌟🌟 |
