@@ -1,3 +1,22 @@
 # 背景
 
+对于一个小型 SaaS 付费产品而言，通常会涉及到账号和支付这两个功能，我们需要知道一个用户是否购买了某项服务、该服务是否到期等等。
+
+具体到 Web App 层面，在笔者有限的职业生涯当中，并没有发现一个好用的同时支持账号和支付的管理系统。许多开发者不得不自己开发一套类似的系统，或者考虑到实现难度和工期而放弃接入支付（就像笔者之前只会开发免费 App 那样）。从另一个角度可能也说明，类似的实现可能都是业务逻辑强相关，不便于分享。
+
+所以笔者期望能实现一个业务无关的、支持账号和支付的管理系统，使得在今后的独立开发过程中能快速接入，一劳永逸 💰 
+
+幸运的是，我们不用从零实现一个这样的系统：
+
+- 账号可以使用 [谷歌登录](https://developers.google.com/identity/gsi/web/guides/overview)、[Apple ID](https://developer.apple.com/sign-in-with-apple/) 等，不用自己维护
+- 支付可以使用 [Stripe](https://stripe.com/)、[Gumroad](https://gumroad.com/)、[Paddle](https://www.paddle.com/) 以及 [Lemon Squeezy](https://www.lemonsqueezy.com/) 等等
+
+我们只需要将上述服务组合即可。相信读者已经知道，笔者最终选择了 谷歌登录 + Lemon Squeezy 的组合方式。
+
+## 为什么选用 谷歌登录
+
+TODO
+
+## 为什么选用 Lemon Squeezy
+
 TODO
