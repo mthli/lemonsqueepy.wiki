@@ -25,8 +25,8 @@
 
 Gumroad、Paddle、Lemon Squeezy 三家均帮助商家解决了跨境税务合规核问题，不同点在于：
 
-| 平台 | 手续费 | 支付方式 | 出金方式 | API 接入 |
-| :--- | :--- | :--- | :--- | :--- |
-| Gumroad | 10% | XXX | XXX | 🌟 |
-| Paddle | 5% + 50¢ | XXX | XXX | 🌟🌟🌟 |
-| Lemon Squeezy | 5% + 50¢ | XXX | XXX | 🌟🌟 |
+| 平台 | 手续费 | 支付方式 | 出金方式 | API 接入 | 备注 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Gumroad | 10% | XXX | XXX | 🌟 ||
+| Paddle | 5% + 50¢ | XXX | XXX | 🌟🌟🌟 | 若产品售价低于 $10，需要联系客服 |
+| Lemon Squeezy | 5% + 50¢ | XXX | XXX | 🌟🌟 ||
