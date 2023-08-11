@@ -19,4 +19,8 @@
 
 ## 为什么选择 Lemon Squeezy
 
+尽管笔者给出了 Stripe、Gumroad、Paddle、Lemon Squeezy 四个选项，但其实只有两个选项：Stripe 和其他。
+
+不选择 Stripe 的原因简单而直接：因为笔者生活在中国大陆，获取一个合法有效的 Stripe 收款账户难度较高，有潜在的税务合规问题，因此优先考虑其他选项。
+
 TODO
