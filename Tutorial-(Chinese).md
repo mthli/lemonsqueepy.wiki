@@ -67,6 +67,12 @@ _如果没有借记卡，非大陆地区的 PayPal 账号应该也可以，但�
 
 - 一个 Lemon Squeezy 账号可以创建多个商店（Store），但对于大多数用户而言，只需要一个商店即可
 - 在一个商店内，可以售卖多种商品（Product），可以是完全没有关系的商品，就像杂货铺那样
-- 对于一个商品，可以创建不同的变种（Variant），比如单次购买 1 个月的服务、持续订阅 1 年的服务等等
+- 对于一个商品，可以创建不同的变种（Variant），比如单次购买一个月的服务、持续订阅一年的服务等等
+
+以笔者创建的 Demo App 为例：
+
+- <https://mthli.lemonsqueezy.com> 是笔者创建的商店
+- 在这个商店中，售卖了 [Lemon Tree](https://mthli.lemonsqueezy.com/checkout/buy/40500aae-2138-4345-a3f2-86695c5debec) 这一种商品
+- 在 Lemon Tree 这个商品中，存在单次付费（Order）和持续订阅（Subscription）两个变种
 
 TODO
