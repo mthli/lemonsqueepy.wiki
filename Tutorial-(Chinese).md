@@ -35,7 +35,7 @@ Gumroad、Paddle、Lemon Squeezy 三家均帮助商家解决了跨境税务合�
 
 **你只需要准备好一张非大陆地区的借记卡（Debit Card）用于收款。如果你没有，建议想办法去办一张。**
 
-_没有借记卡的话，非大陆地区的 PayPal 账号应该也可以，但是 PayPal 电汇回国内银行手续费很高，不划算。_
+_如果没有借记卡，非大陆地区的 PayPal 账号应该也可以，但是 PayPal 电汇回国内银行手续费很高，不划算。_
 
 # 准备工作
 
@@ -60,3 +60,5 @@ _没有借记卡的话，非大陆地区的 PayPal 账号应该也可以，但�
 注意阅读 Lemon Squeezy [可以售卖的商品种类](https://docs.lemonsqueezy.com/help/getting-started/prohibited-products)。
 
 你可以使用 ChatGPT 润色你的想法并填写之，提交后大概两个工作日会有审核结果。
+
+TODO
