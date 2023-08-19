@@ -45,7 +45,7 @@ Gumroad、Paddle、Lemon Squeezy 三家均帮助商家解决了跨境税务合�
 
 ![](https://github.com/mthli/lemonsqueepy/assets/4550173/9db9b108-45e5-4227-9113-3b457eb69f9a)
 
-完成图中的第一步和第二步之后，点击图中的「Activate Store」按钮，填写其中的 `*` 必选项。
+完成图中的第一步和第二步之后，点击第三步的「Activate Store」按钮，填写其中的 `*` 必选项。
 
 在这一步，Lemon Squeezy 不要求你已经开发出线上可用的产品，但你必须准确描述即将售卖的商品的信息和计划：
 
