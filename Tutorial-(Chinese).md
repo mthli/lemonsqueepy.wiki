@@ -74,6 +74,7 @@ _如果没有借记卡，非大陆地区的 PayPal 账号应该也可以，但�
 - <https://mthli.lemonsqueezy.com> 是笔者创建的商店
 - 在笔者创建的商店中，售卖了 [Lemon Tree](https://mthli.lemonsqueezy.com/checkout/buy/40500aae-2138-4345-a3f2-86695c5debec) 这一种商品
 - 在 Lemon Tree 这个商品中，存在单次付费（Order）和持续订阅（Subscription）两个变种
+- _今后笔者的商店中将会出现更多商品 ..._
 
 理解这种对应关系有助于我们接入下文的 API。
 
