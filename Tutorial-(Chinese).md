@@ -35,4 +35,12 @@ Gumroad、Paddle、Lemon Squeezy 三家均帮助商家解决了跨境税务合�
 
 # 准备工作
 
+首先你需要在 Lemon Squeezy 上创建商店（Store），然后再通过 Google OAuth 同意屏幕审核。
+
+## 创建 Lemon Squeezy 商店
+
+如果你之前没有 Lemon Squeezy 账号，[可以在这里注册](https://app.lemonsqueezy.com/register)。
+
+注册完毕以后，你需要在 [Dashboard](https://app.lemonsqueezy.com/dashboard) 里配置好你的商店信息，如图所示：
+
 TODO
