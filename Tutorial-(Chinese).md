@@ -43,4 +43,4 @@ Gumroad、Paddle、Lemon Squeezy 三家均帮助商家解决了跨境税务合�
 
 注册完毕以后，你需要在 [Dashboard](https://app.lemonsqueezy.com/dashboard) 里配置好你的商店信息，如图所示：
 
-TODO
+![](https://postimg.cc/rDmGbqh8)
