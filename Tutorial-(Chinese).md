@@ -43,4 +43,16 @@ Gumroad、Paddle、Lemon Squeezy 三家均帮助商家解决了跨境税务合�
 
 注册完毕以后，你需要在 [Dashboard](https://app.lemonsqueezy.com/dashboard) 里配置好你的商店信息，如图所示：
 
-![](https://i.postimg.cc/7Z1B560T/dashboard.png)
+![](https://github.com/mthli/lemonsqueepy/assets/4550173/9db9b108-45e5-4227-9113-3b457eb69f9a)
+
+完成图中的第一步和第二步之后，点击图中的「Activate Store」按钮，填写其中的 `*` 必选项。
+
+在这一步，Lemon Squeezy 不要求你已经开发出线上可用的产品，但你必须准确描述即将售卖的商品的信息和计划：
+
+- Tell us about you and your business.
+- What types of products do you plan to sell on Lemon Squeezy? 
+- How do you plan to use Lemon Squeezy to sell your products?
+
+注意阅读 Lemon Squeezy [可以售卖的商品种类](https://docs.lemonsqueezy.com/help/getting-started/prohibited-products)。
+
+你可以使用 ChatGPT 润色你的想法并填写之，提交后大概两个工作日会有审核结果。
