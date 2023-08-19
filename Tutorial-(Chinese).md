@@ -77,6 +77,6 @@ _如果没有借记卡，非大陆地区的 PayPal 账号应该也可以，但�
 
 理解这种对应关系有助于我们接入下文的 API。
 
-## 通过 Google OAuth 同意屏幕审核
+## 通过 Google OAuth 审核
 
 TODO
