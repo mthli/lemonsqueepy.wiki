@@ -122,7 +122,7 @@ _如果没有借记卡，非大陆地区的 PayPal 账号应该也可以，但�
 
 如果你的线上 Web App 完成了隐私政策的配置，可以将「发布状态」转为「正式版」等待审核，一般三到五个工作日即可通过。如果审核不通过，按照邮件整改即可。不过按照笔者的教程，应该可以一次通过（笔者整改了两次）。
 
-更多 Google 账号登录的信息可参见 [官方文档](https://developers.google.com/identity/gsi/web/guides/overview?hl=zh-cn)。
+更多 Google 账号登录的信息可以参见 [官方文档](https://developers.google.com/identity/gsi/web/guides/overview?hl=zh-cn)。
 
 # 部署
 
@@ -231,6 +231,8 @@ pm2 start ./pm2.json
 ```
 
 你可以在 `~/.pm2/logs/` 目录下看到所有项目运行日志，以及在 `/var/log/nginx/` 目录下看到所有 NGINX 日志。
+
+更多 PM2 的使用方法可以参见 [官方文档](https://pm2.keymetrics.io/docs/usage/quick-start/)。
 
 # APIs
 
