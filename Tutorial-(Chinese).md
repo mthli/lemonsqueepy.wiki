@@ -230,7 +230,7 @@ SET lemonsqueezy_signing_secret "YOUR_LEMONSQUEEZY_SIGNING_SECRET"
 pm2 start ./pm2.json
 ```
 
-你可以在 `~/.pm2/logs/` 目录下看到所有系统运行日志，以及在 `/var/log/nginx/` 目录下看到所有 NGINX 日志。
+你可以在 `~/.pm2/logs/` 目录下看到所有项目运行日志，以及在 `/var/log/nginx/` 目录下看到所有 NGINX 日志。
 
 # APIs
 
