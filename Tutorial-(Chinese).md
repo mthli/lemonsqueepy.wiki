@@ -126,7 +126,7 @@ _如果没有借记卡，非大陆地区的 PayPal 账号应该也可以，但�
 
 # 部署
 
-这里假设运行的操作系统是 **Debian GNU/Linux 11 (bullseye)**
+假设你的服务器操作系统是 **Debian GNU/Linux 11 (bullseye)**
 
 ## 安装依赖
 
