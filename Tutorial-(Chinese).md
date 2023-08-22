@@ -195,7 +195,9 @@ SET lemonsqueezy_api_key "YOUR_LEMON_SQUEEZY_API_KEY"
 
 然后前往 [Lemon Squeezy Webhooks 页面](https://app.lemonsqueezy.com/settings/webhooks) 创建一个新的 Webhook，需要进行如下配置：
 
-TODO
+- **Callback URL** - 填写 `XXX`
+- **Signing secret** - 填写 `XXX`
+- **What updates should we send?** - 勾选全部事件（目前有 14 个事件）
 
 ## 运行
 
