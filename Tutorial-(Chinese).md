@@ -85,3 +85,12 @@ _如果没有借记卡，非大陆地区的 PayPal 账号应该也可以，但�
 点击顶部栏的「创建凭证」，选择「OAuth 客户端 ID」，应用类型选择「Web 应用」，然后按照截图中的示例填写：
 
 ![](https://github.com/mthli/lemonsqueepy/assets/4550173/331a4c2f-0d49-4f10-86dc-2a7f594d20f5)
+
+其中：
+
+- **名称** - 填写为你自己的 Web App 名称
+- **已授权的 JavaScript 来源** 中
+  - **URL 1** - 填写 Web App 的线上域名
+  - **URL 2** - 必须填写为 `http://localhost`
+  - **URL 3** - 要带上你本地 Web App 的调试端口，比如 `http://localhost:3000`
+- **已获授权的重定向 URI** - 我们用不到，所以不填写
