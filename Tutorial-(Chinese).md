@@ -82,7 +82,7 @@ _如果没有借记卡，非大陆地区的 PayPal 账号应该也可以，但�
 
 接着我们要在 [这个链接](https://console.cloud.google.com/apis/credentials) 创建 Google API 凭证。
 
-点击顶部栏的「创建凭证」，选择「OAuth 客户端 ID」，应用类型选择「Web 应用」，然后按照截图中的示例填写：
+点击顶部栏的「创建凭证」，选择「OAuth 客户端 ID」，应用类型选择「Web 应用」，然后按照如下截图示例填写：
 
 ![](https://github.com/mthli/lemonsqueepy/assets/4550173/331a4c2f-0d49-4f10-86dc-2a7f594d20f5)
 
@@ -99,13 +99,16 @@ _如果没有借记卡，非大陆地区的 PayPal 账号应该也可以，但�
 
 接着我们要在 [这个链接](https://console.cloud.google.com/apis/credentials/consent) 创建 Google OAuth 同意屏幕。
 
-第一步按照截图中的示例填写：
+第一步按照如下截图示例填写：
 
 ![](https://github.com/mthli/lemonsqueepy/assets/4550173/e731e434-0c56-456f-aeab-1c6e25f1c869)
 
-TODO
+个中字段不与赘述。唯一需要注意的是「应用隐私权政策链接」，审核较为严格：
 
-第二步按照截图中的示例填写：
+- 你需要在 Web App 首页添加隐私政策链接，方便用户（和审核人员）查看
+- 隐私政策内容可以参考笔者的示例 <https://lemontree.vercel.app/privacy-policy>，或者自己用 ChatGPT 写一份 😆
+
+第二步按照如下截图示例填写：
 
 ![](https://github.com/mthli/lemonsqueepy/assets/4550173/60f4783d-80c3-4666-803d-8a62b39f672c)
 
