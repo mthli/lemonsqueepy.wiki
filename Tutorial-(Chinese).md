@@ -181,11 +181,19 @@ pipenv install --dev
 
 ## 环境变量
 
-首先我们需要将之前 [创建 Google API 凭证](https://github.com/mthli/lemonsqueepy/wiki/Tutorial-(Chinese)#%E5%88%9B%E5%BB%BA-google-api-%E5%87%AD%E8%AF%81) 获取到的「客户端 ID」通过 `redis-cli` 添加到 Redis 中，比如：
+首先我们需要将之前 [创建 Google API 凭证](https://github.com/mthli/lemonsqueepy/wiki/Tutorial-(Chinese)#%E5%88%9B%E5%BB%BA-google-api-%E5%87%AD%E8%AF%81) 获取到的「客户端 ID」通过 `redis-cli` 添加到 Redis 中：
 
 ```bash
-SADD google_oauth_client_ids "1098077489169-lbdsrj1l2hk3f0ot3j0o33q89iaj1cdr.apps.googleusercontent.com"
+SADD google_oauth_client_ids "YOUR_GOOGLE_API_CLIENT_ID"
 ```
+
+接着前往 [Lemon Squeezy API 页面](https://app.lemonsqueezy.com/settings/api) 创建一个新的 API Key，通过 `redis-cli` 添加到 Redis 中：
+
+```bash
+SET lemonsqueezy_api_key "YOUR_LEMON_SQUEEZY_API_KEY"
+```
+
+然后前往 [Lemon Squeezy Webhooks 页面](https://app.lemonsqueezy.com/settings/webhooks) 创建一个新的 Webhook，需要进行如下配置：
 
 TODO
 
