@@ -120,7 +120,7 @@ _如果没有借记卡，非大陆地区的 PayPal 账号应该也可以，但�
 
 如果你使用的是 React，推荐使用 [@react-oauth/google](https://www.npmjs.com/package/@react-oauth/google) 这个库接入 Google 账号登录，非常傻瓜。
 
-如果你已经有线上 Web App 并完成了隐私政策相关的要求，可以将「发布状态」转为「正式版」等待审核，一般三到五个工作日即可通过。如果审核不通过，按照邮件整改即可。不过按照笔者的教程，应该可以一次通过（笔者整改了两次）。
+如果你的 Web App 完成了隐私政策的配置，可以将「发布状态」转为「正式版」等待审核，一般三到五个工作日即可通过。如果审核不通过，按照邮件整改即可。不过按照笔者的教程，应该可以一次通过（笔者整改了两次）。
 
 更多 Google 账号登录的信息可参见 [官方文档](https://developers.google.com/identity/gsi/web/guides/overview?hl=zh-cn)。
 
