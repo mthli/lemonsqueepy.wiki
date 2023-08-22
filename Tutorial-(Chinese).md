@@ -190,7 +190,7 @@ SADD google_oauth_client_ids "YOUR_GOOGLE_API_CLIENT_ID"
 接着前往 [Lemon Squeezy API 页面](https://app.lemonsqueezy.com/settings/api) 创建一个新的 API Key，通过 `redis-cli` 添加到 Redis 中：
 
 ```bash
-SET lemonsqueezy_api_key "YOUR_LEMON_SQUEEZY_API_KEY"
+SET lemonsqueezy_api_key "YOUR_LEMONSQUEEZY_API_KEY"
 ```
 
 然后前往 [Lemon Squeezy Webhooks 页面](https://app.lemonsqueezy.com/settings/webhooks) 创建一个新的 Webhook，需要进行如下配置：
@@ -202,7 +202,11 @@ SET lemonsqueezy_api_key "YOUR_LEMON_SQUEEZY_API_KEY"
   - 请不要在正式环境使用 `0123456789abcdef` 这个显而易见的例子
 - **What updates should we send?** - 勾选全部事件（目前有 14 个事件）
 
-TODO
+最后将 Signing secret 通过 `redis-cli` 添加到 Redis 中：
+
+```bash
+SET lemonsqueezy_signing_secret "YOUR_LEMONSQUEEZY_SIGNING_SECRET"
+```
 
 ## 运行
 
