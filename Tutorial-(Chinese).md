@@ -215,7 +215,11 @@ SET lemonsqueezy_signing_secret "YOUR_LEMONSQUEEZY_SIGNING_SECRET"
 
 假设你已经成功执行了 [安装依赖](https://github.com/mthli/lemonsqueepy/wiki/Tutorial-(Chinese)#%E5%AE%89%E8%A3%85%E4%BE%9D%E8%B5%96) 中的所有命令，那么接下来只需要进行如下操作：
 
-- TODO
+- 将项目文件 `lemon.mthli.com.conf` 中的 `server_name` 替换为你自己的域名 `YOUR_DOMAIN`
+- 将项目文件 `lemon.mthli.com.conf` 重命名为你自己的域名 `YOUR_DOMAIN.conf`
+- 将 `YOUR_DOMAIN.conf` 复制到 `/etc/nginx/conf.d/` 目录下
+- 执行 `sudo certbot --nginx -d YOUR_DOMAIN` 生成 HTTPS 证书，或者
+- 执行 `sudo certbot renew` 更新证书，避免其 90 天后过期
 
 ## 运行
 
