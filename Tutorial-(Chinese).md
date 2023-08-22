@@ -95,8 +95,18 @@ _如果没有借记卡，非大陆地区的 PayPal 账号应该也可以，但�
 
 至此我们已经创建好凭证了。可以看到右边的「客户端 ID」，复制之，接下来会用到。
 
-## 创建 OAuth 同意屏幕
+## 创建 Google OAuth 同意屏幕
 
-接着我们要在 [这个链接](https://console.cloud.google.com/apis/credentials/consent) 创建 OAuth 同意屏幕。
+接着我们要在 [这个链接](https://console.cloud.google.com/apis/credentials/consent) 创建 Google OAuth 同意屏幕。
+
+第一步按照截图中的示例填写：
+
+![](https://github.com/mthli/lemonsqueepy/assets/4550173/e731e434-0c56-456f-aeab-1c6e25f1c869)
+
+TODO
+
+第二步按照截图中的示例填写：
+
+![](https://github.com/mthli/lemonsqueepy/assets/4550173/60f4783d-80c3-4666-803d-8a62b39f672c)
 
 TODO
