@@ -106,7 +106,7 @@ _如果没有借记卡，非大陆地区的 PayPal 账号应该也可以，但�
 个中字段不与赘述。**唯一需要注意的是「应用隐私权政策链接」，审核较为严格：**
 
 - 你需要在 Web App 首页添加隐私政策链接，方便用户（和审核人员）查看
-- 隐私政策内容可以参考笔者的示例 <https://lemontree.vercel.app/privacy-policy> ，或者自己用 ChatGPT 写一份 😆
+- 隐私政策内容可以参考 [笔者的示例](https://lemontree.vercel.app/privacy-policy)，或者自己用 ChatGPT 写一份 😆
 
 第二步按照如下截图示例填写：
 
