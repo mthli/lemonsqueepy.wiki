@@ -219,7 +219,7 @@ SET lemonsqueezy_signing_secret "YOUR_LEMONSQUEEZY_SIGNING_SECRET"
 - 将项目文件 `lemon.mthli.com.conf` 重命名为你自己的域名 `YOUR_DOMAIN.conf`
 - 将 `YOUR_DOMAIN.conf` 拷贝到 `/etc/nginx/conf.d/` 目录下
 - 执行 `sudo certbot --nginx -d YOUR_DOMAIN` 生成 HTTPS 证书，或者
-- 执行 `sudo certbot renew` 更新证书，避免其 90 天后过期
+- 定期执行 `sudo certbot renew` 更新证书，避免其 90 天后过期
 
 ## 运行
 
