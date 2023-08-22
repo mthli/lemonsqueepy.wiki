@@ -80,4 +80,8 @@ _如果没有借记卡，非大陆地区的 PayPal 账号应该也可以，但�
 
 ## 通过 Google OAuth 审核
 
-TODO
+首先你需要在 [这个链接](https://console.cloud.google.com/apis/credentials) 创建凭证。
+
+点击顶部栏的「创建凭证」，选择「OAuth 客户端 ID」，应用类型选择「Web 应用」，然后按照截图中的示例填写：
+
+![](https://github.com/mthli/lemonsqueepy/assets/4550173/331a4c2f-0d49-4f10-86dc-2a7f594d20f5)
