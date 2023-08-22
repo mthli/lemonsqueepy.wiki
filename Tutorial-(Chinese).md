@@ -209,6 +209,14 @@ SET lemonsqueezy_api_key "YOUR_LEMONSQUEEZY_API_KEY"
 SET lemonsqueezy_signing_secret "YOUR_LEMONSQUEEZY_SIGNING_SECRET"
 ```
 
+## 配置 HTTPS
+
+现如今几乎所有浏览器和操作系统都强制使用 HTTPS 请求了，所以我们也要配置一下。
+
+假设你已经成功执行了 [安装依赖](https://github.com/mthli/lemonsqueepy/wiki/Tutorial-(Chinese)#%E5%AE%89%E8%A3%85%E4%BE%9D%E8%B5%96) 中的所有步骤，那么接下来只需要进行如下操作：
+
+- TODO
+
 ## 运行
 
 TODO
