@@ -78,9 +78,9 @@ _如果没有借记卡，非大陆地区的 PayPal 账号应该也可以，但�
 
 理解这种对应关系有助于我们接入下文的 API。
 
-## 通过 Google OAuth 审核
+## 创建 Google API 凭证
 
-首先你需要在 [这个链接](https://console.cloud.google.com/apis/credentials) 创建凭证。
+接着我们要在 [这个链接](https://console.cloud.google.com/apis/credentials) 创建 Google API 凭证。
 
 点击顶部栏的「创建凭证」，选择「OAuth 客户端 ID」，应用类型选择「Web 应用」，然后按照截图中的示例填写：
 
@@ -94,3 +94,9 @@ _如果没有借记卡，非大陆地区的 PayPal 账号应该也可以，但�
 - **已获授权的重定向 URI** - 我们用不到，所以不填写
 
 至此我们已经创建好凭证了。可以看到右边的「客户端 ID」，复制之，接下来会用到。
+
+## 创建 OAuth 同意屏幕
+
+接着我们要在 [这个链接](https://console.cloud.google.com/apis/credentials/consent) 创建 OAuth 同意屏幕。
+
+TODO
