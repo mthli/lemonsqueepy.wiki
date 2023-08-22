@@ -197,6 +197,8 @@ SET lemonsqueezy_api_key "YOUR_LEMON_SQUEEZY_API_KEY"
 
 - **Callback URL** - 填写 `XXX`
 - **Signing secret** - 请务必填写一个长度为 16 的字符串，比如 `0123456789abcdef`
+  - 我们需要使用这个字符串进行 `AES-128` 加解密，所以字符串长度必须为 16
+  - 请不要在正式环境使用 `0123456789abcdef` 这个显而易见的例子
 - **What updates should we send?** - 勾选全部事件（目前有 14 个事件）
 
 ## 运行
