@@ -86,9 +86,9 @@ _如果没有借记卡，非大陆地区的 PayPal 账号应该也可以，但�
 
 ![](https://github.com/mthli/lemonsqueepy/assets/4550173/331a4c2f-0d49-4f10-86dc-2a7f594d20f5)
 
-- **名称** - 填写为你自己的 Web App 名称
+- **名称** - 填写你的 Web App 名称
 - **已授权的 JavaScript 来源**
-  - **URL 1** - 填写 Web App 的线上域名
+  - **URL 1** - 填写你的 Web App 的线上域名
   - **URL 2** - 必须填写为 `http://localhost`
   - **URL 3** - 要带上你本地 Web App 的调试端口，比如 `http://localhost:3000`
 - **已获授权的重定向 URI** - 我们用不到，所以不填写
