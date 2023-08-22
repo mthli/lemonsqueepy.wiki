@@ -78,6 +78,12 @@ _如果没有借记卡，非大陆地区的 PayPal 账号应该也可以，但�
 
 理解这种对应关系有助于我们上架和管理商品。
 
+## 设置 Lemon Squeezy API
+
+假设你已经通过了 Lemon Squeezy 的商店审核（可以开店了），除了尽量走完 Setup 中的步骤（比如绑定出金方式）以外，还需要进行如下配置。
+
+TODO
+
 ## 创建 Google API 凭证
 
 接着我们要在 [这个链接](https://console.cloud.google.com/apis/credentials) 创建 Google API 凭证。
