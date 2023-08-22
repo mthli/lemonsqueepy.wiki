@@ -128,10 +128,10 @@ _如果没有借记卡，非大陆地区的 PayPal 账号应该也可以，但�
 
 这里假设运行的操作系统是 **Debian GNU/Linux 11 (bullseye)**
 
-首先需要安装以下依赖：
+首先安装以下依赖：
 
 ```bash
-# 安装 Nginx
+# 安装 NGINX
 sudo apt-get install nginx
 sudo systemd enable nginx
 sudo systemd start nginx
