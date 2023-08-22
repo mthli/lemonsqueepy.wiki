@@ -223,7 +223,14 @@ SET lemonsqueezy_signing_secret "YOUR_LEMONSQUEEZY_SIGNING_SECRET"
 
 ## 运行
 
-TODO
+直接运行如下命令即可：
+
+```bash
+# 请确保你不是在 pipenv shell 中运行该命令即可
+pm2 start ./pm2.json
+```
+
+你可以在 `~/.pm2/logs/` 目录下看到所有项目运行日志，以及在 `/var/log/nginx/` 目录下看到所有 NGINX 日志。
 
 # APIs
 
