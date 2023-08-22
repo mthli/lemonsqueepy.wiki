@@ -184,6 +184,7 @@ pipenv install --dev
 首先我们需要将之前 [创建 Google API 凭证](https://github.com/mthli/lemonsqueepy/wiki/Tutorial-(Chinese)#%E5%88%9B%E5%BB%BA-google-api-%E5%87%AD%E8%AF%81) 获取到的「客户端 ID」通过 `redis-cli` 添加到 Redis 中：
 
 ```bash
+# SADD 可以同时支持多个项目（商品）使用 Google 账号登录
 SADD google_oauth_client_ids "YOUR_GOOGLE_API_CLIENT_ID"
 ```
 
