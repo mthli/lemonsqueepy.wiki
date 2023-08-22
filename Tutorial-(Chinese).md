@@ -126,4 +126,57 @@ _如果没有借记卡，非大陆地区的 PayPal 账号应该也可以，但�
 
 # 部署
 
+这里假设运行的操作系统是 **Debian GNU/Linux 11 (bullseye)**
+
+首先需要安装以下依赖：
+
+```bash
+# 安装 Nginx
+sudo apt-get install nginx
+sudo systemd enable nginx
+sudo systemd start nginx
+
+# 安装 Redis
+sudo apt-get install redis
+sudo systemd enable redis
+sudo systemd start redis
+
+# 安装 MongoDB
+# https://www.mongodb.com/docs/manual/tutorial/install-mongodb-on-debian/
+sudo apt-get install gnupg curl
+curl -fsSL https://pgp.mongodb.com/server-6.0.asc | sudo gpg -o /usr/share/keyrings/mongodb-server-6.0.gpg --dearmor
+echo "deb [ signed-by=/usr/share/keyrings/mongodb-server-6.0.gpg] http://repo.mongodb.org/apt/debian bullseye/mongodb-org/6.0 main" | sudo tee /etc/apt/sources.list.d/mongodb-org-6.0.list
+sudo apt-get update
+sudo apt-get install -y mongodb-org
+sudo systemctl enable mongod
+sudo systemctl start mongod
+
+# 安装 Certbot
+sudo apt-get install certbot
+sudo apt-get install python3-certbot-nginx
+
+# 安装 PM2
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.3/install.sh | bash
+nvm install node # 这里需要重启 Bash
+npm install -g pm2
+pm2 install pm2-logrotate
+
+# 安装 Python3 和 Pip3
+sudo apt-get install python3
+sudo apt-get install python3-pip
+
+# 安装 Pyenv
+# https://github.com/pyenv/pyenv#automatic-installer
+curl https://pyenv.run | bash
+
+# 安装 Pipenv
+pip install --user pipenv
+
+# 安装本项目的所有依赖
+git clone git@github.com:mthli/lemonsqueepy.git
+cd ./lemonsqueepy/
+pipenv install
+pipenv install --dev
+```
+
 TODO
