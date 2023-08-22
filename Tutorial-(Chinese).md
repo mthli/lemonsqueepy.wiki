@@ -197,7 +197,7 @@ SET lemonsqueezy_api_key "YOUR_LEMONSQUEEZY_API_KEY"
 然后前往 [Lemon Squeezy Webhooks 页面](https://app.lemonsqueezy.com/settings/webhooks) 创建一个新的 Webhook，需要进行如下配置：
 
 - **Callback URL** - 按照 `https://YOUR_DOMAIN/api/webhooks/lemonsqueezy` 的格式填写
-  - 比如笔者的后端 URL 是 `https://lemon.mthli.com/api/webhooks/lemonsqueezy`
+  - 比如笔者的服务器 URL 是 `https://lemon.mthli.com/api/webhooks/lemonsqueezy`
 - **Signing secret** - 请务必填写一个长度为 16 的字符串，比如 `0123456789abcdef`
   - 我们将会使用这个字符串进行 AES-128 加解密，所以字符串长度必须为 16
   - 请不要在正式环境使用 `0123456789abcdef` 这个显而易见的例子
