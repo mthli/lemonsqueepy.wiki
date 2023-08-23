@@ -468,6 +468,6 @@ POST /api/licenses/activate
 
 答：可以，任何不上架 App Store 或者 Google Play 的软件都可以使用。
 
-问：怎么给用户退款？需要做什么额外操作吗？
+问：如何手动管理订单、订阅和证书，比如给用户退款？
 
-答：在 Lemon Squeezy Dashboard 发起退款即可，系统会根据 Webhooks 回调自动更新订单、订阅或证书状态。
+答：在 [Lemon Squeezy Dashboard](https://app.lemonsqueezy.com/orders) 直接操作即可，系统会根据 Webhooks 回调自动更新订单、订阅或证书状态。
