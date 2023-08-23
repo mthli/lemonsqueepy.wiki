@@ -310,4 +310,8 @@ POST /api/user/oauth/google
 
 ## 创建订单或订阅
 
+首先你需要在 [Lemon Squeezy Products 页面](https://app.lemonsqueezy.com/products) 点击 Share 按钮，生成一个 Checkout Link：
+
+![](https://github.com/mthli/lemonsqueepy/assets/4550173/d3a62ac4-ae3c-445c-a191-16124675a358)
+
 TODO
