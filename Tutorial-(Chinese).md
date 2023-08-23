@@ -387,8 +387,19 @@ GET /api/subscriptions/check
 
 ## 校验证书是否可用
 
-对于证书（License）而言，其实是不需要与账号绑定的，只要证书有效即可校验通过。
+[在创建订单或订阅时](https://github.com/mthli/lemonsqueepy/wiki/Tutorial-(Chinese)#%E5%88%9B%E5%BB%BA%E8%AE%A2%E5%8D%95%E6%88%96%E8%AE%A2%E9%98%85)，你可以配置是否同时生成证书（License）。
+
+对于证书而言，其实是不需要与账号绑定的，只要证书有效即可校验通过。
 
 ```js
-TODO
+// Request Method
+GET /api/licenses/check
+  ?license_key=... // 必需；填写对应订单或订阅的 license key（用户可用在自己的邮件中获取到）
+  &test_mode=false // 可选；默认为 false，即线上环境
 ```
+
+如果想在测试环境测试，即 `&test_mode=true` ，需要在 Stripe 申请一张测试信用卡。
+
+## 激活证书
+
+TODO
