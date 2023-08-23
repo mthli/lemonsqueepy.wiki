@@ -348,4 +348,8 @@ GET /api/subscriptions/check
 
 ## 校验证书是否可用
 
+对于证书（License）而言，其实是不需要与账号绑定的，只要证书有效即可校验通过。
+
+```js
 TODO
+```
