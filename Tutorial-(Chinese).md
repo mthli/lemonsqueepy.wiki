@@ -266,7 +266,7 @@ POST /api/user/register
   "name": "",
   "avatar": "",
   "create_timestamp": 1692784307,
-  "update_timestamp": 1692784307,
+  "update_timestamp": 1692784307
 }
 ```
 
@@ -276,6 +276,13 @@ POST /api/user/register
 // Request Method
 POST /api/user/oauth/google
 
+// Request Body
+{
+  "credential": "...",
+  "user_token": "...",
+  "verify_exp": false
+}
+
 // Response Body
 {
   "id": "...",    // 将用于创建 Lemon Squeezy 订单或订阅
@@ -284,7 +291,7 @@ POST /api/user/oauth/google
   "name": "...",
   "avatar": "...",
   "create_timestamp": 1692784307,
-  "update_timestamp": 1692784720,
+  "update_timestamp": 1692784720
 }
 ```
 
