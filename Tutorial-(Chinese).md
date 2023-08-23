@@ -470,4 +470,4 @@ POST /api/licenses/activate
 
 问：怎么给用户退款？需要做什么额外操作吗？
 
-答：在 Lemon Squeezy Dashboard 直接发起退款即可，系统会根据 Webhooks 回调自动更新订单、订阅或证书状态。
+答：在 Lemon Squeezy Dashboard 发起退款即可，系统会根据 Webhooks 回调自动更新订单、订阅或证书状态。
