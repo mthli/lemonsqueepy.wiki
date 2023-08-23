@@ -116,13 +116,13 @@ _如果没有借记卡，非大陆地区的 PayPal 账号应该也可以，但�
 
 第三步全是可选字段，可以不填；第四步是最终预览效果。
 
-至此我们已经填写完了所有信息，已经可以在测试环境使用 Google 账号登录了（需要把自己的邮箱添加到测试人员名单中）。
+至此我们已经填写完了所有信息，已经可以在测试环境使用 Google 登录了（需要把自己的邮箱添加到测试人员名单中）。
 
-如果你使用的是 React，推荐使用 [@react-oauth/google](https://www.npmjs.com/package/@react-oauth/google) 这个库接入 Google 账号登录，非常傻瓜。
+如果你使用的是 React，推荐使用 [@react-oauth/google](https://www.npmjs.com/package/@react-oauth/google) 这个库接入 Google 登录，非常傻瓜。
 
 如果你的线上 Web App 完成了隐私政策的配置，可以将「发布状态」转为「正式版」等待审核，一般三到五个工作日即可通过。如果审核不通过，按照邮件整改即可。不过按照笔者的教程，应该可以一次通过（笔者整改了两次）。
 
-更多 Google 账号登录的信息可以参见 [官方文档](https://developers.google.com/identity/gsi/web/guides/overview?hl=zh-cn)。
+更多 Google 登录的信息可以参见 [官方文档](https://developers.google.com/identity/gsi/web/guides/overview?hl=zh-cn)。
 
 # 部署
 
@@ -186,7 +186,7 @@ pipenv install --dev
 首先我们需要将之前 [创建 Google API 凭证](https://github.com/mthli/lemonsqueepy/wiki/Tutorial-(Chinese)#%E5%88%9B%E5%BB%BA-google-api-%E5%87%AD%E8%AF%81) 获取到的「客户端 ID」通过 `redis-cli` 添加到 Redis 中：
 
 ```bash
-# SADD 可以同时支持多个项目（商品）使用 Google 账号登录
+# SADD 可以同时支持多个项目（商品）使用 Google 登录
 SADD google_oauth_client_ids "YOUR_GOOGLE_API_CLIENT_ID"
 ```
 
@@ -304,7 +304,7 @@ POST /api/user/oauth/google
 }
 ```
 
-更多 Google 账号登录的信息可以参见 [官方文档](https://developers.google.com/identity/gsi/web/guides/overview?hl=zh-cn)。
+更多 Google 登录的信息可以参见 [官方文档](https://developers.google.com/identity/gsi/web/guides/overview?hl=zh-cn)。
 
 ## 创建订单或订阅
 
