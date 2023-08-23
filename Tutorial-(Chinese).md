@@ -448,7 +448,9 @@ POST /api/licenses/activate
 }
 ```
 
-以上就是目前支持的所有 API 了，应该能满足大部分账号和支付场景。如有新需求或者 Bugs 可以在本项目的 [Issues](https://github.com/mthli/lemonsqueepy/issues) 页面反馈。
+以上就是目前支持的所有 API 了，应该能满足大部分账号和支付场景。
+
+如有新需求或者 Bugs 可以在本项目的 [Issues](https://github.com/mthli/lemonsqueepy/issues) 页面反馈。
 
 # Q & A
 
