@@ -8,14 +8,14 @@
 
 幸运的是，我们不用从零实现一个这样的系统：
 
-- 账号可以使用 [谷歌登录](https://developers.google.com/identity/gsi/web/guides/overview)、[Apple ID](https://developer.apple.com/sign-in-with-apple/) 等，不用自己维护
+- 账号可以使用 [Google 登录](https://developers.google.com/identity/gsi/web/guides/overview)、[Apple ID](https://developer.apple.com/sign-in-with-apple/) 等，不用自己维护
 - 支付可以使用 [Stripe](https://stripe.com/)、[Gumroad](https://gumroad.com/)、[Paddle](https://www.paddle.com/) 以及 [Lemon Squeezy](https://www.lemonsqueezy.com/) 等等
 
-我们只需要将上述服务组合即可。相信读者已经知道，笔者最终选择了 谷歌登录 + Lemon Squeezy 的组合方式。
+我们只需要将上述服务组合即可。相信读者已经知道，笔者最终选择了 Google 登录 + Lemon Squeezy 的组合方式。
 
-## 为什么选择 谷歌登录
+## 为什么选择 Google 登录
 
-从生态建设（Web、Android）来看，谷歌的账号系统是最为强势的，可以覆盖尽可能多的人群。
+从生态建设（Web、Android）来看，Google 的账号系统是最为强势的，可以覆盖尽可能多的人群。
 
 ## 为什么选择 Lemon Squeezy
 
@@ -27,9 +27,9 @@ Gumroad、Paddle、Lemon Squeezy 三家均帮助商家解决了跨境税务合�
 
 | 平台 | 手续费 | 支付方式 | 出金方式 | 备注 |
 | :--- | :--- | :--- | :--- | :--- |
-| Gumroad | 10% | 借记卡、PayPal、苹果支付、谷歌支付 | 借记卡（香港）、PayPal、Stripe | 最低售满 $10 才能出金 |
-| Paddle | 5% + 50¢ | 借记卡、PayPal、苹果支付、谷歌支付、支付宝 | PayPal、Payoneer、Wire | 若产品售价低于 $10，需要联系客服自定义价格 |
-| Lemon Squeezy | 5% + 50¢ | 借记卡、PayPal、苹果支付、谷歌支付、支付宝、微信支付 | 借记卡（香港）、PayPal | 最低售满 $50 才能出金 |
+| Gumroad | 10% | 借记卡、PayPal、Apple Pay、Google Pay | 借记卡（香港）、PayPal、Stripe | 最低售满 $10 才能出金 |
+| Paddle | 5% + 50¢ | 借记卡、PayPal、Apple Pay、Google Pay、支付宝 | PayPal、Payoneer、Wire | 若产品售价低于 $10，需要联系客服自定义价格 |
+| Lemon Squeezy | 5% + 50¢ | 借记卡、PayPal、Apple Pay、Google Pay、支付宝、微信支付 | 借记卡（香港）、PayPal | 最低售满 $50 才能出金 |
 
 可以看到，Lemon Squeezy 手续费较低，且支持支付宝和微信支付，综合来看是（中国大陆地区收款的）最佳选择。
 
@@ -240,7 +240,7 @@ pm2 start ./pm2.json
 
 目前我们已经支持如下场景：
 
-- [x] 谷歌登录
+- [x] Google 登录
 - [x] 校验订单是否可用
 - [x] 校验订阅是否可用
 - [x] 校验证书是否可用
@@ -275,7 +275,7 @@ POST /api/user/register
 }
 ```
 
-## 谷歌登录
+## Google 登录
 
 该方法将返回完整的用户信息，后续校验订单或订阅是否可用的方法均依赖于这些信息。
 
@@ -286,9 +286,9 @@ POST /api/user/oauth/google
 // Request Body
 // Content-Type: application/json
 {
-  "credential": "...", // 必需；传入谷歌登录组件返回的 credential 字段 (凭证）
+  "credential": "...", // 必需；传入 Google 登录组件返回的 credential 字段 (凭证）
   "user_token": "...", // 可选；如果之前使用了预注册标记用户，在这里传入预注册获取的 token
-  "verify_exp": false  // 可选；检查谷歌登录凭证是否过期，默认为 false，不检查
+  "verify_exp": false  // 可选；检查 Google 登录凭证是否过期，默认为 false，不检查
 }
 
 // Response Body
@@ -316,7 +316,7 @@ POST /api/user/oauth/google
 
 ```js
 const checkoutUrl = 'https://YOUR_CHECKOUT_LINK'
-  + `?checkout[custom][user_id]=${userId}` // 必需；填写之前谷歌登录获取到的 id 字段，否则无法校验订单或订阅
+  + `?checkout[custom][user_id]=${userId}` // 必需；填写之前 Google 登录获取到的 id 字段，否则无法校验订单或订阅
   + `&checkout[email]=${email}` // 可选；直接将 Gmail 邮箱填写到 Checkout 页面，免得用户再手动填写一次
 ```
 
