@@ -381,7 +381,7 @@ GET /api/subscriptions/check
 }
 ```
 
-当订阅不可用时状态 `status` 较为复杂，具体可以参见 [Lemon Squeezy API 文档](https://docs.lemonsqueezy.com/api/subscriptions#the-subscription-object)。
+当订阅不可用时 `status` 较为复杂，具体可以参见 [Lemon Squeezy API 文档](https://docs.lemonsqueezy.com/api/subscriptions#the-subscription-object)。
 
 如果想在测试环境测试，即 `&test_mode=true` ，需要在 Stripe 申请一张测试信用卡。
 
