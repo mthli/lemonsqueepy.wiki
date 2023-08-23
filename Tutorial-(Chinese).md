@@ -322,6 +322,6 @@ const checkoutUrl = 'https://YOUR_CHECKOUT_LINK'
 
 完整示例可参见笔者的示例代码 [lemontree/src/Order.tsx](https://github.com/mthli/lemontree/blob/master/src/Order.tsx#L66)。
 
-## 校验订单是否可用
+## 校验订单或订阅是否可用
 
 TODO
