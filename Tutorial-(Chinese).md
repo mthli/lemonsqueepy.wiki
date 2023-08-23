@@ -324,4 +324,28 @@ const checkoutUrl = 'https://YOUR_CHECKOUT_LINK'
 
 ## 校验订单或订阅是否可用
 
+请务必理解在 [创建 Lemon Squeezy 商店](https://github.com/mthli/lemonsqueepy/wiki/Tutorial-(Chinese)#%E5%88%9B%E5%BB%BA-lemon-squeezy-%E5%95%86%E5%BA%97) 章节中提到的商店和商品的关系。
+
+```js
+// 校验订单是否可用
+GET /api/orders/check
+  ?user_token=...  // 必需；当前用户的 token
+  &store_id=...    // 必需；商店 ID，在 Lemon Squeezy 的 Settings - Stores 页面获取
+  &product_id=...  // 必需；产品 ID，在 Lemon Squeezy 的 Product Details 页面获取
+  &variant_id=...  // 必需；变种 ID，在 Lemon Squeezy 的 Product Details 页面获取
+  &test_mode=false // 可选；默认为 false，即线上环境
+
+// 校验订阅是否可用
+GET /api/subscriptions/check
+  ?user_token=...  // 必需；当前用户的 token
+  &store_id=...    // 必需；商店 ID，在 Lemon Squeezy 的 Settings - Stores 页面获取
+  &product_id=...  // 必需；产品 ID，在 Lemon Squeezy 的 Product Details 页面获取
+  &variant_id=...  // 必需；变种 ID，在 Lemon Squeezy 的 Product Details 页面获取
+  &test_mode=false // 可选；默认为 false，即线上环境
+```
+
+如果想在测试环境测试，即 `&test_mode=true` ，需要在 Stripe 申请一张测试信用卡。
+
+## 校验证书是否可用
+
 TODO
