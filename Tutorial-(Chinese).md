@@ -339,13 +339,13 @@ GET /api/orders/check
 // Content-Type: application/json
 {
   "available": true, // true 表示可用（已支付），false 表示其它不可用状态
-  "status": "paid",  // 当前订单状态，枚举：
-                     // "pending" - 等待支付
-                     // "paid" - 已支付
-                     // "failed" - 支付失败
+  "status": "paid",  // 当前订单状态；枚举：
+                     // "pending"  - 等待支付
+                     // "paid"     - 已支付
+                     // "failed"   - 支付失败
                      // "refunded" - 已退款
-  "created_at": "2023-08-08T10:02:20", // 创建时间，为符合 ISO 8601 格式的字符串
-  "updated_at": "2023-08-09T10:04:28"  // 更新时间，为符合 ISO 8601 格式的字符串
+  "created_at": "2023-08-08T10:02:20", // 创建时间，格式为符合 ISO 8601 的字符串
+  "updated_at": "2023-08-09T10:04:28"  // 更新时间，格式为符合 ISO 8601 的字符串
 }
 ```
 
@@ -367,12 +367,21 @@ GET /api/subscriptions/check
 // Response Body
 // Content-Type: application/json
 {
-  "available": true, // true 表示可用（已支付），false 表示其它不可用状态
-  "status": "paid",  // 枚举订阅状态；"pending" 等待支付，"paid" 已支付，"failed" 支付失败，"refunded" 已退款
-  "created_at": "2023-08-08T10:02:20", // 创建时间，为符合 ISO 8601 格式的字符串
-  "updated_at": "2023-08-09T10:04:28"  // 更新时间，为符合 ISO 8601 格式的字符串
+  "available": true, // true 表示可用（试用期或活跃期），false 表示其它不可用状态
+  "status": "paid",  // 当前订阅状态；枚举：
+                     // "on_trial"  - 试用期
+                     // "active"    - 活跃期
+                     // "paused"
+                     // "past_due"
+                     // "unpaid"
+                     // "cancelled"
+                     // "expired"
+  "created_at": "2023-08-08T10:02:20", // 创建时间，格式为符合 ISO 8601 的字符串
+  "updated_at": "2023-08-09T10:04:28"  // 更新时间，格式为符合 ISO 8601 的字符串
 }
 ```
+
+当订阅不可用时状态（status）较为复杂，具体可以参见 [Lemon Squeezy API 文档](https://docs.lemonsqueezy.com/api/subscriptions#the-subscription-object)。
 
 如果想在测试环境测试，即 `&test_mode=true` ，需要在 Stripe 申请一张测试信用卡。
 
