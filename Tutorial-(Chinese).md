@@ -461,3 +461,7 @@ POST /api/licenses/activate
 问：该项目可以同时支持多个 Web App 吗？
 
 答：可以，只需要部署一次，通过 `redis-cli` 添加不同 Web App 的 Google API 凭证即可。
+
+问：该项目可以给非 Web App 使用吗？
+
+答：可以，任何不上架 App Store 或者 Google Play 的软件都可以使用。
