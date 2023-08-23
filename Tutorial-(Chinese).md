@@ -315,7 +315,7 @@ POST /api/user/oauth/google
 随后需要在 Web App 中按照以下规则在 Checkout Link 中添加自定义字段：
 
 ```js
-const checkoutUrl = 'https://mthli.lemonsqueezy.com/checkout/buy/40500aae-2138-4345-a3f2-86695c5debec'
+const checkoutUrl = 'https://YOUR_LEMONSQUEEZY_STORE_DOMAIN/checkout/buy/40500aae-2138-4345-a3f2-86695c5debec'
   + `?checkout[custom][user_id]=${userId}` // 必需；填写之前谷歌登录获取到的 id 字段，否则无法系统无法校验订单或订阅
   + `&checkout[email]=${email}` // 可选；直接将 Gmail 邮箱填写到 Checkout 页面，免得用户再手动填写一次
 ```
