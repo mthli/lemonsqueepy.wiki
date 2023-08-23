@@ -254,6 +254,8 @@ pm2 start ./pm2.json
 
 具体 API 的使用方法可以参见笔者的示例代码 [mthli/lemontree](https://github.com/mthli/lemontree)。
 
+![](https://github.com/mthli/lemonsqueepy/assets/4550173/7cff81fe-3b1a-4265-9430-feabb6156ff0)
+
 ## 预注册（可选）
 
 如果你的 Web App 允许用户在非登录状态下体验部分功能，可以使用这个接口的返回值作为用户标记。
