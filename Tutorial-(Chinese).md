@@ -405,7 +405,7 @@ GET /api/licenses/check
   "available": true,     // true 表示可用（活跃期），false 表示其它不可用状态
   "status": "active",    // 当前证书状态；枚举：
                          // "inactive" - 非活跃期（未激活）
-                         // "active"   - 活跃期
+                         // "active"   - 活跃期（已激活）
                          // "expired"  - 已过期
                          // "disabled" - 被禁止
   "activation_limit": 5, // 该证书的激活次数限制
