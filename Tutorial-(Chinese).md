@@ -396,7 +396,7 @@ GET /api/subscriptions/check
 ```js
 // Request Method
 GET /api/licenses/check
-  ?license_key=... // 必需；填写对应订单或订阅的 license key（用户可用在自己的邮件中获取到）
+  ?license_key=... // 必需；填写对应订单或订阅的 license key（用户可以在自己的邮件中获取到）
   &test_mode=false // 可选；默认为 false，即线上环境
 
 // Response Body
@@ -418,5 +418,38 @@ GET /api/licenses/check
 如果想在测试环境测试，即 `&test_mode=true` ，需要在 Stripe 申请一张测试信用卡。
 
 ## 激活证书
+
+请务必使用该接口激活证书，而不是自己请求 Lemon Squeezy API，
+
+```js
+// Request Method
+POST /api/licenses/activate
+
+// Request Body
+// Content-Type: application/json
+{
+  "license_key": "...",  // 必需；用户手动填写的 license key
+  "instance_name": "..." // 必需；给这次激活操作起个名字，比如在什么设备上激活的
+}
+
+// Response Body
+// Content-Type: application/json
+{
+  "available": true,     // true 表示可用（活跃期），false 表示其它不可用状态
+  "status": "active",    // 当前证书状态；枚举：
+                         // "inactive" - 非活跃期
+                         // "active"   - 活跃期
+                         // "expired"  - 已过期
+                         // "disabled" - 被禁止
+  "activation_limit": 5, // 该证书的激活次数限制
+  "instances_count": 4,  // 该证书已经被激活次数
+  "created_at": "2023-08-08T10:02:20", // 创建时间，格式为符合 ISO 8601 的字符串
+  "updated_at": "2023-08-09T10:04:28"  // 更新时间，格式为符合 ISO 8601 的字符串
+}
+```
+
+以上。
+
+# Q & A
 
 TODO
