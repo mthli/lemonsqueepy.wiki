@@ -255,10 +255,10 @@ pm2 start ./pm2.json
 如果你的 Web App 允许用户在非登录状态下体验部分功能，可以使用这个接口的返回值作为用户标记。
 
 ```js
-// Request
+// Request Method
 POST /api/user/register
 
-// Response
+// Response Body
 {
   "id": "...",
   "token": "...", // 建议使用 token 作为用户标识符
@@ -273,9 +273,21 @@ POST /api/user/register
 ## 谷歌登录
 
 ```js
-// Request
+// Request Method
 POST /api/user/oauth/google
 
-// Response
-TODO
+// Response Body
+{
+  "id": "...",    // 将用于创建 Lemon Squeezy 订单或订阅
+  "token": "...", // 将用于校验 Lemon Squeezy 订单或订阅的状态
+  "email": "...",
+  "name": "...",
+  "avatar": "...",
+  "create_timestamp": 1692784307,
+  "update_timestamp": 1692784720,
+}
 ```
+
+## 校验订单是否可用
+
+TODO
