@@ -277,11 +277,7 @@ POST /api/user/register
 
 ## 谷歌登录
 
-该方法将返回完整的用户信息。
-
-后续校验订单和订阅状态的方法均依赖于登录状态。
-
-更多 Google 账号登录的信息可以参见 [官方文档](https://developers.google.com/identity/gsi/web/guides/overview?hl=zh-cn)。
+该方法将返回完整的用户信息。后续校验订单和订阅状态的方法均依赖于登录状态。
 
 ```js
 // Request Method
@@ -308,10 +304,16 @@ POST /api/user/oauth/google
 }
 ```
 
+更多 Google 账号登录的信息可以参见 [官方文档](https://developers.google.com/identity/gsi/web/guides/overview?hl=zh-cn)。
+
 ## 创建订单或订阅
 
-首先你需要在 [Lemon Squeezy Products 页面](https://app.lemonsqueezy.com/products) 点击 Share 按钮，生成一个 Checkout Link：
+首先你需要在 [Lemon Squeezy Products 页面](https://app.lemonsqueezy.com/products) 点击「Share」按钮，生成一个 Checkout Link：
 
 ![](https://github.com/mthli/lemonsqueepy/assets/4550173/d3a62ac4-ae3c-445c-a191-16124675a358)
 
+随后需要在 Web App 中按照以下规则在 Checkout Link 中添加自定义字段：
+
+```js
 TODO
+```
