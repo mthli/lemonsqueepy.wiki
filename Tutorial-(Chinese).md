@@ -467,3 +467,7 @@ POST /api/licenses/activate
 问：该项目可以给非 Web App 使用吗？
 
 答：可以，任何不上架 App Store 或者 Google Play 的软件都可以使用。
+
+问：怎么给用户退款？需要做什么额外操作吗？
+
+答：在 Lemon Squeezy Dashboard 直接发起退款即可，系统会根据 Webhooks 回调自动更新订单、订阅或证书状态。
