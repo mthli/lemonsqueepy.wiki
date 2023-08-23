@@ -272,8 +272,8 @@ POST /api/user/register
   "email": "",
   "name": "",
   "avatar": "",
-  "create_timestamp": 1692784307,
-  "update_timestamp": 1692784307
+  "create_timestamp": 1692784307, // UNIX 时间戳，单位为秒
+  "update_timestamp": 1692784307  // UNIX 时间戳，单位为秒
 }
 ```
 
@@ -301,8 +301,8 @@ POST /api/user/oauth/google
   "email": "...",
   "name": "...",
   "avatar": "...",
-  "create_timestamp": 1692784307,
-  "update_timestamp": 1692784720
+  "create_timestamp": 1692784307, // UNIX 时间戳，单位为秒
+  "update_timestamp": 1692784720  // UNIX 时间戳，单位为秒
 }
 ```
 
