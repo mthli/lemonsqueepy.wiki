@@ -454,4 +454,10 @@ POST /api/licenses/activate
 
 # Q & A
 
-TODO
+问：该项目可以同时支持多个商店吗？
+
+答：可以，只需要部署一次，在调用 API 时设置对应的 `store_id` 即可。
+
+问：该项目可以同时支持多个 Web App 吗？
+
+答：可以，只需要部署一次，通过 `redis-cli` 添加不同 Web App 的 Google API 凭证即可。
