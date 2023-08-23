@@ -316,7 +316,7 @@ POST /api/user/oauth/google
 
 ```js
 const checkoutUrl = 'https://YOUR_CHECKOUT_LINK'
-  + `?checkout[custom][user_id]=${userId}` // 必需；填写之前谷歌登录获取到的 id 字段，否则无法无法校验订单或订阅
+  + `?checkout[custom][user_id]=${userId}` // 必需；填写之前谷歌登录获取到的 id 字段，否则无法校验订单或订阅
   + `&checkout[email]=${email}` // 可选；直接将 Gmail 邮箱填写到 Checkout 页面，免得用户再手动填写一次
 ```
 
