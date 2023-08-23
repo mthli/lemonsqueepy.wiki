@@ -252,7 +252,7 @@ pm2 start ./pm2.json
 - 一个独立的服务（推荐），并从 Node.js 或者 Go 等语言实现的后端服务中发起 RPC 请求
 - 一个 Python 网络框架，并在其中添加自己的业务逻辑
 
-具体 API 的使用方法可以参见笔者写的示例代码 [mthli/lemontree](https://github.com/mthli/lemontree)
+具体 API 的使用方法可以参见笔者写的示例代码 [mthli/lemontree](https://github.com/mthli/lemontree)。
 
 ## 预注册（可选）
 
