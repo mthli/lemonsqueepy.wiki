@@ -369,8 +369,8 @@ GET /api/subscriptions/check
 {
   "available": true, // true 表示可用（试用期或活跃期），false 表示其它不可用状态
   "status": "paid",  // 当前订阅状态；枚举：
-                     // "on_trial"  - 试用期
-                     // "active"    - 活跃期
+                     // "on_trial" - 试用期
+                     // "active"   - 活跃期
                      // "paused"
                      // "past_due"
                      // "unpaid"
@@ -381,7 +381,7 @@ GET /api/subscriptions/check
 }
 ```
 
-当订阅不可用时状态（status）较为复杂，具体可以参见 [Lemon Squeezy API 文档](https://docs.lemonsqueezy.com/api/subscriptions#the-subscription-object)。
+当订阅不可用时状态 `status` 较为复杂，具体可以参见 [Lemon Squeezy API 文档](https://docs.lemonsqueezy.com/api/subscriptions#the-subscription-object)。
 
 如果想在测试环境测试，即 `&test_mode=true` ，需要在 Stripe 申请一张测试信用卡。
 
