@@ -277,7 +277,7 @@ POST /api/user/register
 
 ## 谷歌登录
 
-该方法将返回完整的用户信息，后续校验订单和订阅状态的方法均依赖于这些信息。
+该方法将返回完整的用户信息，后续校验订单或订阅是否可用的方法均依赖于这些信息。
 
 ```js
 // Request Method
@@ -295,7 +295,7 @@ POST /api/user/oauth/google
 // Content-Type: application/json
 {
   "id": "...",    // 将用于创建 Lemon Squeezy 订单或订阅
-  "token": "...", // 将用于校验 Lemon Squeezy 订单或订阅的状态
+  "token": "...", // 将用于校验 Lemon Squeezy 订单或订阅是否可用
   "email": "...",
   "name": "...",
   "avatar": "...",
