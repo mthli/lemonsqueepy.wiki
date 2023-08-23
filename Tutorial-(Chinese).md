@@ -252,7 +252,7 @@ pm2 start ./pm2.json
 - 一个独立的服务（推荐），并从 Node.js 或者 Go 等语言实现的后端服务中发起 RPC 请求
 - 一个 Python 网络框架，并在其中添加自己的业务逻辑
 
-具体 API 的使用方法可以参见笔者写的示例代码 [mthli/lemontree](https://github.com/mthli/lemontree)。
+具体 API 的使用方法可以参见笔者的示例代码 [mthli/lemontree](https://github.com/mthli/lemontree)。
 
 ## 预注册（可选）
 
@@ -286,7 +286,7 @@ POST /api/user/oauth/google
 // Request Body
 // Content-Type: application/json
 {
-  "credential": "...", // 必选；传入谷歌登录组件返回的 credential 字段 (凭证）
+  "credential": "...", // 必需；传入谷歌登录组件返回的 credential 字段 (凭证）
   "user_token": "...", // 可选；如果之前使用了预注册标记用户，在这里传入预注册获取的 token
   "verify_exp": false  // 可选；检查谷歌登录凭证是否过期，默认为 false，不检查
 }
@@ -308,12 +308,20 @@ POST /api/user/oauth/google
 
 ## 创建订单或订阅
 
-首先你需要在 [Lemon Squeezy Products 页面](https://app.lemonsqueezy.com/products) 点击「Share」按钮，生成一个 Checkout Link：
+首先你需要在 [Lemon Squeezy Products 页面](https://app.lemonsqueezy.com/products) 点击「Share」按钮，生成一个 Checkout Link，
 
 ![](https://github.com/mthli/lemonsqueepy/assets/4550173/d3a62ac4-ae3c-445c-a191-16124675a358)
 
 随后需要在 Web App 中按照以下规则在 Checkout Link 中添加自定义字段：
 
 ```js
-TODO
+const checkoutUrl = 'https://mthli.lemonsqueezy.com/checkout/buy/40500aae-2138-4345-a3f2-86695c5debec'
+  + `?checkout[custom][user_id]=${userId}` // 必需；填写之前谷歌登录获取到的 id 字段，否则无法系统无法校验订单或订阅
+  + `&checkout[email]=${email}` // 可选；直接将 Gmail 邮箱填写到 Checkout 页面，免得用户再手动填写一次
 ```
+
+完整示例可参见笔者的示例代码 [mthli/lemontree](https://github.com/mthli/lemontree)。
+
+## 校验订单是否可用
+
+TODO
