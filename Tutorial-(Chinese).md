@@ -339,7 +339,36 @@ GET /api/orders/check
 // Content-Type: application/json
 {
   "available": true, // true 表示可用（已支付），false 表示其它不可用状态
-  "status": "paid",  // 枚举订单状态；"pending" - 等待支付，"paid" - 已支付，"failed" - 支付失败，"refunded" - 已退款
+  "status": "paid",  // 当前订单状态，枚举：
+                     // "pending" - 等待支付
+                     // "paid" - 已支付
+                     // "failed" - 支付失败
+                     // "refunded" - 已退款
+  "created_at": "2023-08-08T10:02:20", // 创建时间，为符合 ISO 8601 格式的字符串
+  "updated_at": "2023-08-09T10:04:28"  // 更新时间，为符合 ISO 8601 格式的字符串
+}
+```
+
+如果想在测试环境测试，即 `&test_mode=true` ，需要在 Stripe 申请一张测试信用卡。
+
+## 校验订阅是否可用
+
+请务必理解在 [创建 Lemon Squeezy 商店](https://github.com/mthli/lemonsqueepy/wiki/Tutorial-(Chinese)#%E5%88%9B%E5%BB%BA-lemon-squeezy-%E5%95%86%E5%BA%97) 章节中提到的商店和商品的关系。
+
+```js
+// Request Method
+GET /api/subscriptions/check
+  ?user_token=...  // 必需；当前用户的 token
+  &store_id=...    // 必需；商店 ID，在 Lemon Squeezy 的 Settings - Stores 页面获取
+  &product_id=...  // 必需；产品 ID，在 Lemon Squeezy 的 Product Details 页面获取
+  &variant_id=...  // 必需；变种 ID，在 Lemon Squeezy 的 Product Details 页面获取
+  &test_mode=false // 可选；默认为 false，即线上环境
+
+// Response Body
+// Content-Type: application/json
+{
+  "available": true, // true 表示可用（已支付），false 表示其它不可用状态
+  "status": "paid",  // 枚举订阅状态；"pending" 等待支付，"paid" 已支付，"failed" 支付失败，"refunded" 已退款
   "created_at": "2023-08-08T10:02:20", // 创建时间，为符合 ISO 8601 格式的字符串
   "updated_at": "2023-08-09T10:04:28"  // 更新时间，为符合 ISO 8601 格式的字符串
 }
