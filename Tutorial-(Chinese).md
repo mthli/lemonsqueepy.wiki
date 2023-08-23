@@ -252,7 +252,7 @@ pm2 start ./pm2.json
 
 ## 预注册（可选）
 
-如果你的 Web App 允许用户在非登录状态下体验部分功能，可以使用这个接口的返回值作为 `User` 标记。
+如果你的 Web App 允许用户在非登录状态下体验部分功能，可以使用这个接口的返回值作为用户标记。
 
 ```js
 // Request Method
@@ -272,6 +272,12 @@ POST /api/user/register
 ```
 
 ## 谷歌登录
+
+该方法将返回完整的用户信息。
+
+后续校验订单和订阅状态的方法均依赖于登录状态。
+
+更多 Google 账号登录的信息可以参见 [官方文档](https://developers.google.com/identity/gsi/web/guides/overview?hl=zh-cn)。
 
 ```js
 // Request Method
