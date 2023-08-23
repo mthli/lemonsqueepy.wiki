@@ -280,9 +280,9 @@ POST /api/user/oauth/google
 // Request Body
 // Content-Type: application/json
 {
-  "credential": "...", // 必选；传入谷歌登录组件返回的 credential 字段 (凭据）
+  "credential": "...", // 必选；传入谷歌登录组件返回的 credential 字段 (凭证）
   "user_token": "...", // 可选；如果之前使用了预注册标记用户，在这里传入预注册获取的 token
-  "verify_exp": false  // 可选；检查谷歌登录凭据是否过期，默认为 false，不检查
+  "verify_exp": false  // 可选；检查谷歌登录凭证是否过期，默认为 false，不检查
 }
 
 // Response Body
