@@ -391,6 +391,8 @@ GET /api/subscriptions/check
 
 对于证书而言，其实是不需要与账号绑定的，只要证书有效即可校验通过。
 
+所以证书适用于一些不需要登录功能的场景，比如 Windows 激活码。
+
 ```js
 // Request Method
 GET /api/licenses/check
