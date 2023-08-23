@@ -398,6 +398,21 @@ GET /api/subscriptions/check
 GET /api/licenses/check
   ?license_key=... // 必需；填写对应订单或订阅的 license key（用户可用在自己的邮件中获取到）
   &test_mode=false // 可选；默认为 false，即线上环境
+
+// Response Body
+// Content-Type: application/json
+{
+  "available": true,     // true 表示可用（活跃期），false 表示其它不可用状态
+  "status": "active",    // 当前证书状态；枚举：
+                         // "inactive" - 非活跃期（未激活）
+                         // "active"   - 活跃期
+                         // "expired"  - 已过期
+                         // "disabled" - 被禁止
+  "activation_limit": 5, // 该证书的激活次数限制
+  "instances_count": 4,  // 该证书已经被激活次数
+  "created_at": "2023-08-08T10:02:20", // 创建时间，格式为符合 ISO 8601 的字符串
+  "updated_at": "2023-08-09T10:04:28"  // 更新时间，格式为符合 ISO 8601 的字符串
+}
 ```
 
 如果想在测试环境测试，即 `&test_mode=true` ，需要在 Stripe 申请一张测试信用卡。
