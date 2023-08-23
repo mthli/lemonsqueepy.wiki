@@ -252,13 +252,14 @@ pm2 start ./pm2.json
 
 ## 预注册（可选）
 
-如果你的 Web App 允许用户在非登录状态下体验部分功能，可以使用这个接口的返回值作为用户标记。
+如果你的 Web App 允许用户在非登录状态下体验部分功能，可以使用这个接口的返回值作为 `User` 标记。
 
 ```js
 // Request Method
 POST /api/user/register
 
 // Response Body
+// Content-Type: application/json
 {
   "id": "...",
   "token": "...", // 建议使用 token 作为用户标识符
@@ -277,13 +278,15 @@ POST /api/user/register
 POST /api/user/oauth/google
 
 // Request Body
+// Content-Type: application/json
 {
-  "credential": "...",
-  "user_token": "...",
-  "verify_exp": false
+  "credential": "...", // 必选；TODO
+  "user_token": "...", // 可选；如果之前使用了预注册标记用户，在这里传入预注册获取的 token
+  "verify_exp": false  // 可选；检查谷歌登录凭证是否过期，默认为 false，不检查
 }
 
 // Response Body
+// Content-Type: application/json
 {
   "id": "...",    // 将用于创建 Lemon Squeezy 订单或订阅
   "token": "...", // 将用于校验 Lemon Squeezy 订单或订阅的状态
