@@ -250,6 +250,32 @@ pm2 start ./pm2.json
 - 一个独立的服务（推荐），并从 Node.js 或者 Go 等语言实现的后端服务中发起 RPC 请求
 - 一个 Python 网络框架，并在其中添加自己的业务逻辑
 
+## 预注册（可选）
+
+如果你的 Web App 允许用户在非登录状态下体验部分功能，可以使用这个接口的返回值作为用户标记。
+
+```js
+// Request
+POST /api/user/register
+
+// Response
+{
+  "id": "...",
+  "token": "...", // 建议使用 token 作为用户标识符
+  "email": "",
+  "name": "",
+  "avatar": "",
+  "create_timestamp": 1692784307,
+  "update_timestamp": 1692784307,
+}
+```
+
 ## 谷歌登录
 
+```js
+// Request
+POST /api/user/oauth/google
+
+// Response
 TODO
+```
