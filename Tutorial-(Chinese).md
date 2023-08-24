@@ -474,4 +474,4 @@ POST /api/licenses/activate
 
 问：该项目与直接请求 Lemon Squeezy API 有何不同吗？
 
-答：如果你试图在前端直接接入 Lemon Squeezy API，你将暴露你的 API Key；且 Lemon Squeezy API 设计并不合理，该项目解决了不同 API 之间的差异性，否则你将不得不在每个 App 里都实现相似的兼容逻辑。
+答：如果你试图在前端直接接入 Lemon Squeezy API，你将暴露你的 API Key；且 Lemon Squeezy API 设计并不合理，该项目解决了不同 API 之间的差异性，否则你将不得不在每个 App 里实现相似的兼容逻辑。
