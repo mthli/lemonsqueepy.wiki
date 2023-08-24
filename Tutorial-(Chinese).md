@@ -471,3 +471,7 @@ POST /api/licenses/activate
 问：如何手动管理订单、订阅和证书，比如给用户退款？
 
 答：在 [Lemon Squeezy Dashboard](https://app.lemonsqueezy.com/orders) 直接操作即可，系统会根据 Webhooks 回调自动更新订单、订阅或证书状态。
+
+问：该项目与直接请求 Lemon Squeezy API 有何不同吗？
+
+答：有，如果你试图在前端直接接入 Lemon Squeezy API，你将暴露你的 API Key；且 Lemon Squeezy API 设计并不合理，该项目解决了不同 API 之间的差异性。
